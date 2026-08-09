@@ -44,6 +44,12 @@ streamlit run streamlit_app.py
 
 Then open http://localhost:8501
 
+## Python version
+
+Use **Python 3.12**. TensorFlow does not publish wheels for Python 3.14 yet, so a 3.14
+environment fails to install the dependencies. On Streamlit Community Cloud the version is
+chosen under `Advanced settings` when the app is first deployed.
+
 ## Deploy
 
 Deployed on [Streamlit Community Cloud](https://share.streamlit.io): sign in with GitHub,
